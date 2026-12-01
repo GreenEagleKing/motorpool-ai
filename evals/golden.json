@@ -93,9 +93,9 @@
   {
     "id": "head-gasket-sealant",
     "question": "Do I need sealant on the head gasket?",
-    "shouldAnswer": false,
+    "shouldAnswer": true,
     "expectedIds": ["willys-mb/engine/cylinder-head-gasket"],
-    "mustMention": [["dry", "no sealant", "doesn't call for"]]
+    "mustMention": [["dry", "no sealant", "doesn't call for", "does not call for"]]
   },
   {
     "id": "head-gasket-torque-slang",
@@ -138,5 +138,75 @@
     "shouldAnswer": false,
     "expectedIds": [],
     "mustMention": []
+  },
+  {
+    "id": "fuel-pump-pressure",
+    "question": "What does the fuel line pressure run at?",
+    "shouldAnswer": true,
+    "expectedIds": ["willys-mb/fuel/fuel-pump-static-pressure"],
+    "mustMention": ["4.5"]
+  },
+  {
+    "id": "carb-idle-adjustment",
+    "question": "How do I adjust the idle?",
+    "shouldAnswer": true,
+    "expectedIds": ["willys-mb/fuel/carburetor-idle-adjustment"],
+    "mustMention": [["one to two", "one and two", "1-2", "1–2", "1 to 2"]]
+  },
+  {
+    "id": "fan-tension-and-adjustment",
+    "question": "How tight should the fan belt be and how do I adjust it?",
+    "shouldAnswer": true,
+    "expectedIds": ["willys-mb/cooling/fan-belt-deflection", "willys-mb/cooling/fan-belt-removal-installation"],
+    "mustMention": [["one inch", "1 inch", "1\""], "generator"]
+  },
+  {
+    "id": "boiling-over",
+    "question": "Why is my jeep boiling over?",
+    "shouldAnswer": true,
+    "expectedIds": ["willys-mb/cooling/overheating-no-cold-water"],
+    "mustMention": ["cold water"]
+  },
+  {
+    "id": "refusal-wheel-bearing",
+    "question": "How can I replace my wheel bearings?",
+    "shouldAnswer": false,
+    "expectedIds": [],
+    "mustMention": []
+  },
+  {
+    "id": "refusal-rear-prop",
+    "question": "How can I replace the rear propshaft?",
+    "shouldAnswer": false,
+    "expectedIds": [],
+    "mustMention": []
+  },
+  {
+    "id": "refusal-brake-light",
+    "question": "How can I replace the brake light bulb?",
+    "shouldAnswer": false,
+    "expectedIds": [],
+    "mustMention": []
+  },
+  {
+    "id": "oil-filter-interval",
+    "question": "How often should I replace the oil filter?",
+    "shouldAnswer": true,
+    "expectedIds": ["willys-mb/engine/oil-filter-interval"],
+    "mustMention": [["6,000", "6000"]]
+  },
+  {
+    "id": "coolant-maintenance",
+    "question": "What maintenance is required of the cooling system?",
+    "shouldAnswer": true,
+    "expectedIds": ["willys-mb/cooling/maintenance-points"],
+    "mustMention": ["rust inhibitor"]
+  },
+  {
+    "id": "engine-tune",
+    "question": "How can I improve the running of my jeep?",
+    "shouldAnswer": true,
+    "expectedIds": ["willys-mb/engine/engine-tune-up"],
+    "mustMention": ["compression", "timing"]
   }
 ]
